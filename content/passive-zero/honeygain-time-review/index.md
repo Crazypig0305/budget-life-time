@@ -171,7 +171,7 @@ Honeygain 目前有兩種出金方式：
 
 延伸閱讀：[EarnApp 時間帳：改按時計費後怎麼算](/passive-zero/earnapp-2022-review/)
 
-延伸閱讀：[TRXFlow 協作軌時間帳：設定 30 分鐘、第一年動手 4.5 小時，折算時薪值不值得](/passive-zero/trxflow-time-cost/)
+延伸閱讀：[Voltkai 協作軌時間帳：設定 30 分鐘、第一年動手 4.5 小時，折算時薪值不值得](/passive-zero/voltkai-time-cost/)
 
 延伸閱讀：看完整分類 [零時間躺賺：設定一次、之後完全不用管的被動收入](/passive-zero/)
 
